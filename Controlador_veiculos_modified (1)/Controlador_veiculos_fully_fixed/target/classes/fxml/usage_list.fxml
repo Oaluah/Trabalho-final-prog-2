@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="com.cadastro.veiculos.veiculos.ui.UsageListController">
+    <children>
+        <VBox spacing="8" AnchorPane.bottomAnchor="10" AnchorPane.leftAnchor="10" AnchorPane.rightAnchor="10" AnchorPane.topAnchor="10">
+            <HBox spacing="6">
+                <Label text="Placa:" />
+                <TextField fx:id="placaField" />
+                <Button onAction="#onBuscar" text="Buscar" />
+                <Label text="Data (YYYY-MM-DD):" />
+                <TextField fx:id="dateField" promptText="2025-10-21" />
+                <Button onAction="#onBuscarPorData" text="Buscar por data" />
+            </HBox>
+            <TableView fx:id="table" prefHeight="400">
+                <columns>
+                    <TableColumn fx:id="colRetirada" prefWidth="151.60001182556152" text="Retirada" />
+                    <TableColumn fx:id="colDevolucao" prefWidth="143.39999389648438" text="Devolução" />
+                    <TableColumn fx:id="colMotorista" prefWidth="227.59994506835938" text="Motorista (CNH)" />
+                </columns>
+            </TableView>
+        </VBox>
+    </children>
+</AnchorPane>

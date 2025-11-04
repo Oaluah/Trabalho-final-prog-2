@@ -1,0 +1,31 @@
+module com.controlador.controlador_veiculos {
+    requires javafx.controls;
+    requires javafx.fxml;
+    requires org.mongodb.driver.sync.client;
+    requires org.mongodb.driver.core;
+    requires org.mongodb.bson;
+    requires jbcrypt;
+
+    // Se você tem jars modulares para essas libs, descomente e ajuste os nomes dos módulos.
+    // requires org.controlsfx.controls;
+    // requires com.dlsc.formsfx;
+    // requires org.mongodb.driver.sync; // verifique o nome do módulo do driver que você usa
+    // requires org.mongodb.bson;
+    // requires com.google.gson;
+    // requires org.apache.httpcomponents.httpclient;
+    // requires org.apache.httpcomponents.httpcore;
+    // requires jbcrypt;
+
+    // Abre os pacotes que são usados pelo FXML
+    opens com.cadastro.veiculos.veiculos to javafx.fxml;
+    opens com.cadastro.veiculos.veiculos.model to javafx.fxml;
+    opens com.cadastro.veiculos.veiculos.ui to javafx.fxml;
+
+    // Exporta pacotes usados por outras partes (ou deixe apenas os necessários)
+    exports com.cadastro.veiculos.veiculos;
+    exports com.cadastro.veiculos.veiculos.model;
+    exports com.cadastro.veiculos.veiculos.dao;
+    exports com.cadastro.veiculos.veiculos.service;
+    exports com.cadastro.veiculos.veiculos.ui;
+    exports com.cadastro.veiculos.veiculos.util;
+}

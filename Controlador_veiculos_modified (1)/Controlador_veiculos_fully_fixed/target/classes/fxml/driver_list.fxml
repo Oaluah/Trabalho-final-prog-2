@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.cadastro.veiculos.veiculos.ui.DriverListController"
+      spacing="8">
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+
+    <Label text="Lista de Motoristas" style="-fx-font-size:16px; -fx-font-weight:bold;" />
+    <TableView fx:id="tableDrivers" prefHeight="300">
+        <columns>
+            <TableColumn fx:id="colNome" text="Nome" />
+            <TableColumn fx:id="colEndereco" text="Endereço" />
+            <TableColumn fx:id="colCNH" text="CNH" />
+            <TableColumn fx:id="colSetor" text="Setor" />
+        </columns>
+    </TableView>
+
+    <HBox spacing="8">
+        <Button text="Atualizar" onAction="#onRefresh"/>
+        <Label fx:id="statusLabel" textFill="green"/>
+    </HBox>
+</VBox>

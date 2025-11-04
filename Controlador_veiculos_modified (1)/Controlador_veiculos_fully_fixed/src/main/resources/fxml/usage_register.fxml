@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.cadastro.veiculos.veiculos.ui.UsageRegisterController">
+    <children>
+        <VBox spacing="8" AnchorPane.topAnchor="10" AnchorPane.leftAnchor="10" AnchorPane.rightAnchor="10" AnchorPane.bottomAnchor="10">
+            <HBox spacing="6">
+                <Label text="Placa:"/>
+                <TextField fx:id="placaField" promptText="Placa do veículo"/>
+                <Label text="Motorista (CNH):"/>
+                <TextField fx:id="cnhField" promptText="CNH do motorista"/>
+                <Button text="Registrar Retirada" onAction="#onRegistrar"/>
+            </HBox>
+            <Label fx:id="statusLabel" textFill="green"/>
+        </VBox>
+    </children>
+</AnchorPane>

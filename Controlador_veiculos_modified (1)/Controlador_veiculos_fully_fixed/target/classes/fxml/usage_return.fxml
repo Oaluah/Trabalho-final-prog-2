@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.cadastro.veiculos.veiculos.ui.UsageReturnController"
+      spacing="10">
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+
+    <Label text="Devolução de Veículo" style="-fx-font-size:16px; -fx-font-weight:bold;" />
+    <HBox spacing="8">
+        <Label text="Placa:"/>
+        <TextField fx:id="placaField" promptText="Placa do veículo" />
+        <Button text="Registrar Devolução" onAction="#onRegistrarDevolucao"/>
+    </HBox>
+
+    <Label fx:id="statusLabel" textFill="green"/>
+</VBox>

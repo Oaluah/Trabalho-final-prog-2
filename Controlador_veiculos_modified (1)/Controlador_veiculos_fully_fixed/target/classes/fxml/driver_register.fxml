@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.cadastro.veiculos.veiculos.ui.DriverRegisterController"
+      spacing="10">
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+    <Label text="Registrar Motorista" style="-fx-font-size:16px; -fx-font-weight:bold;"/>
+    <GridPane hgap="8" vgap="8">
+        <Label text="Nome:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="nomeField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+        <Label text="Endereço:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="enderecoField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        <Label text="CNH:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="cnhField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+        <Label text="Setor:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="setorField" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+    </GridPane>
+    <HBox spacing="8">
+        <Button text="Salvar" onAction="#saveDriver"/>
+        <Label fx:id="statusLabel"/>
+    </HBox>
+</VBox>
